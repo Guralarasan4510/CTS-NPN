@@ -1,0 +1,45 @@
+# Backend
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.23
+psycopg[binary]
+alembic==1.12.1
+
+# ML & Data Science
+pandas>=2.2.0
+numpy==1.26.2
+scikit-learn==1.3.2
+xgboost==2.0.2
+tensorflow==2.15.0
+shap==0.43.0
+joblib==1.3.2
+
+# OCR & NLP
+pytesseract==0.3.10
+Pillow==10.1.0
+pdf2image==1.16.3
+spacy==3.7.2
+transformers==4.35.2
+
+# Notifications
+twilio==8.10.0
+firebase-admin==6.2.0
+
+# Frontend
+streamlit==1.28.1
+plotly==5.18.0
+
+# Utilities
+python-dotenv==1.0.0
+email-validator==2.1.0
+aiofiles==23.2.1
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
